@@ -1,13 +1,20 @@
 APLPhys project overview
 
 ### Structure
-- APLPhys
-  - Scripted namespace
+- APLPhys.dws
+  - Loads the user into the APLPhys namespace
   - Loads script files
+- APLPhys
+  - [\]Link](https://github.com/dyalog/link)-able .apl* files
+    - [Run](Run)
 - MiPhys
   - MiServer MiSite
   - Interactively play with live-rendered simulations
   - Modify aplphys input, run simulations and receive output
+  - Demos
+    - LJmelt
+
+### Wish list
 - CreateAtoms
   - Number of atoms
   - Box dimensions
