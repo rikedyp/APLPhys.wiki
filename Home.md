@@ -7,7 +7,9 @@ This project is a preliminary investigation into physics simulations in APL. It 
 The code is available as Dyalog [\]Link](https://github.com/dyalog/link)-able .apl* files.
 
 ### Documentation
-The code will be explained in a series of Jupyter notebooks which can be read here on GitHub, using [nbviewer](https://nbviewer.jupyter.org/) or with a Jupyter installation with the [Dyalog Jupyter kernel](https://github.com/Dyalog/dyalog-jupyter-kernel). These will reside in the [Jupyter] folder.
+The overall project will be documented on the [wiki](https://github.com/rikedyp/APLPhys/wiki)
+
+Individual code examples will be explained in a series of Jupyter notebooks which can be read here on GitHub, using [nbviewer](https://nbviewer.jupyter.org/) or with a Jupyter installation with the [Dyalog Jupyter kernel](https://github.com/Dyalog/dyalog-jupyter-kernel). These will reside in the [Jupyter](#) folder.
 
 ### Audience
 We hope that this project will appeal to physical science, computing and mathematics students and teachers; researchers in physics and materials science, and those using molecular dynamics in particular; and of course the APL and array programming communities.
@@ -17,7 +19,7 @@ As it stands, this project only contains a proof-of-concept for a simple Lennard
 
 ### Repository branches
 The [master](https://github.com/rikedyp/APLPhys/tree/master) branch will contain code which aims to be semantically clear with regards to the procedure of the simulations.  
-The [faster](https://github.com/rikedyp/APLPhys/tree/faster) branch will contain code which is rewritten to be more computationally efficient.
+The [faster](https://github.com/rikedyp/APLPhys/tree/faster) branch will contain code which is altered to be more computationally efficient. These alterations will be explained in the [Jupyter notebooks](#) for each program.
 
 ### Future
 We hope to expand this project to include other computational simulation models, initially inspired by the LAMMPS gamut. There is also the potential to use APL for processing experimental data, perhaps in combination with Microsoft Office Excel (and perhaps libre office?).
