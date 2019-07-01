@@ -14,7 +14,7 @@ APLPhys project overview
   - Demos
     - LJmelt
 
-### Wish list
+### Wish list / TODO / TODocument
 - CreateAtoms
   - Number of atoms
   - Box dimensions
@@ -54,3 +54,5 @@ APLPhys project overview
 - MonteCarloNeutron
   - Monte Carlo particle penetration
   - Measured constants / parameters
+- Input Hamiltonians and derive integrators using AutoDiff
+  - https://scicomp.stackexchange.com/questions/25199/how-to-integrate-numerically-nos%C3%A9-hoover-equation
