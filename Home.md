@@ -4,7 +4,13 @@ Computational physics in APL
 ## Overview
 This project is a preliminary investigation into physics simulations in APL. It is intended to demonstrate APL as a tool for translating algorithms and mathematical formulae into executable code. 
 
-The code is available as Dyalog [\]Link](https://github.com/dyalog/link)-able .apl* files.
+The code is available as Dyalog [\]Link](https://github.com/dyalog/link)-able .apl* files.  
+In a CLEAR WS, ]Link.Create APLPhys "path/to/APLPhys/folder/containing/.apl\*\_files"  
+Use the ```Run``` function to run the LJmelt sample  
+```APL
+      ⍝ The full file path is required if you haven't changed directory (]CD) to the APLPhys folder
+      Run 'Examples/LJmelt.aplphys'
+```
 
 ### Documentation
 The overall project will be documented on the [wiki](https://github.com/rikedyp/APLPhys/wiki)
@@ -16,10 +22,6 @@ We hope that this project will appeal to physical science, computing and mathema
 
 ### Scope
 As it stands, this project only contains a proof-of-concept for a simple Lennard-Jones melt velocity Verlet simulation. We hope the accompanying code explanations and comparative speed tests will show that APL is suitable as a rapid-development tool with the added benefit of tolerable computation speed.
-
-### Repository branches
-The [master](https://github.com/rikedyp/APLPhys/tree/master) branch will contain code which aims to be semantically clear with regards to the procedure of the simulations.  
-The [faster](https://github.com/rikedyp/APLPhys/tree/faster) branch will contain code which is altered to be more computationally efficient. These alterations will be explained in the [Jupyter notebooks](#) for each program.
 
 ### Future
 We hope to expand this project to include other computational simulation models, initially inspired by the LAMMPS gamut. There is also the potential to use APL for processing experimental data, perhaps in combination with Microsoft Office Excel (and perhaps libre office?).
