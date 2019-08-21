@@ -1,9 +1,6 @@
 APLPhys project overview
 
 ### Structure
-- APLPhys.dws
-  - Loads the user into the APLPhys namespace
-  - Loads script files
 - APLPhys
   - [\]Link](https://github.com/dyalog/link)-able .apl* files
     - [Run](Run)
@@ -13,6 +10,7 @@ APLPhys project overview
   - Modify aplphys input, run simulations and receive output
   - Demos
     - LJmelt
+    - BrazilNut
 
 ### Wish list / TODO / TODocument
 - CreateAtoms
